@@ -1,0 +1,17 @@
+# Model files (too large for GitHub)
+*.pkl
+*.h5
+*.keras
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
